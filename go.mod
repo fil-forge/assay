@@ -9,7 +9,7 @@ require (
 	github.com/fil-forge/ucantone v0.0.0-20261123131543-0ef2b25abb66
 	github.com/fil-forge/ucantool v0.1.1-0.20260828113620-3bf3c8647457
 	github.com/ipfs/go-cid v0.6.2
-	github.com/ipni/go-libipni v0.10.0
+	github.com/ipni/go-libipni v0.10.1
 	github.com/libp2p/go-libp2p v0.51.0
 	github.com/multiformats/go-multibase v0.3.0
 	github.com/multiformats/go-multicodec v0.10.0
